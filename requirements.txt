@@ -1,0 +1,8 @@
+torch>=2.2.0
+torchaudio
+openai-whisper
+ffmpeg-python
+streamlit
+pandas
+numpy
+tqdm
